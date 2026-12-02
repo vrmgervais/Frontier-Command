@@ -1,0 +1,27 @@
+{
+  "id": "scenery",
+  "trees": [
+    {
+      "path": "res://assets/kaykit/scenery/tree_single_A.gltf",
+      "scale": 1.35
+    },
+    {
+      "path": "res://assets/kaykit/scenery/tree_single_B.gltf",
+      "scale": 1.3
+    }
+  ],
+  "stump": {
+    "path": "res://assets/kaykit/scenery/tree_single_A_cut.gltf",
+    "scale": 1.3
+  },
+  "rocks": [
+    {
+      "path": "res://assets/kaykit/scenery/rock_single_C.gltf",
+      "scale": 2.4
+    },
+    {
+      "path": "res://assets/kaykit/scenery/rock_single_E.gltf",
+      "scale": 1.9
+    }
+  ]
+}

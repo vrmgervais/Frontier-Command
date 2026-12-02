@@ -1,0 +1,63 @@
+{
+  "id": "hero_ranger",
+  "order": 3,
+  "name": "Ranger",
+  "hero": true,
+  "food": 0,
+  "cost": {
+    "gold": 0,
+    "wood": 0
+  },
+  "hotkey": "",
+  "train_time": 0,
+  "radius": 0.42,
+  "sight": 10,
+  "respawn": 60,
+  "regen": 4.0,
+  "bar_height": 1.95,
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/characters/Rogue.glb",
+        "scale": 0.66,
+        "hide": [
+          "Knife_Offhand",
+          "1H_Crossbow",
+          "Knife",
+          "Throwable"
+        ],
+        "team_parts": [
+          "Rogue_Cape"
+        ]
+      }
+    ],
+    "animations": {
+      "idle": "Idle",
+      "walk": "Running_A",
+      "attack": "2H_Ranged_Shoot",
+      "work": "2H_Ranged_Shoot",
+      "ability": "2H_Ranged_Shooting",
+      "death": "Death_A"
+    }
+  },
+  "description": "Fast marksman with the longest reach.",
+  "hp": 340,
+  "speed": 3.5,
+  "damage": 19,
+  "armor": 2,
+  "range": 7.0,
+  "cooldown": 0.95,
+  "projectile": "arrow",
+  "ability": {
+    "id": "volley",
+    "name": "Arrow Storm",
+    "type": "blast",
+    "icon": "volley",
+    "damage": 55,
+    "radius": 3.2,
+    "range": 9.0,
+    "delay": 0.6,
+    "cooldown": 22,
+    "description": "Rains arrows on a wide area for 55 damage."
+  }
+}

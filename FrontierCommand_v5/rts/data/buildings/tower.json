@@ -1,0 +1,45 @@
+{
+  "id": "tower",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/buildings/building_tower_A_{team}.gltf",
+        "scale": 1.55
+      }
+    ],
+    "construction": [
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_A.gltf",
+        "scale": 1.6
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_B.gltf",
+        "scale": 1.6
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_C.gltf",
+        "scale": 1.6
+      }
+    ]
+  },
+  "name": "Guard Tower",
+  "description": "Shoots nearby enemies.",
+  "size": 2,
+  "height": 3.4,
+  "hp": 350,
+  "armor": 4,
+  "sight": 9,
+  "cost": {
+    "gold": 110,
+    "wood": 90
+  },
+  "build_time": 26,
+  "hotkey": "W",
+  "damage": 12,
+  "range": 6.5,
+  "cooldown": 1.2,
+  "projectile": "arrow",
+  "requires": [
+    "lumber_mill"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "weapons",
+  "name": "Sharper Blades",
+  "description": "+3 damage for footmen and knights.",
+  "applies": [
+    "footman",
+    "knight"
+  ],
+  "stat": "damage",
+  "amount": 3,
+  "cost": {
+    "gold": 200,
+    "wood": 50
+  },
+  "time": 35,
+  "hotkey": "W",
+  "icon_model": {
+    "path": "res://assets/kaykit/items/sword_2handed_color.gltf"
+  }
+}

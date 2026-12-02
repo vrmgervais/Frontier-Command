@@ -1,0 +1,50 @@
+{
+  "id": "knight",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/characters/Knight.glb",
+        "scale": 0.64,
+        "hide": [
+          "1H_Sword_Offhand",
+          "Badge_Shield",
+          "Rectangle_Shield",
+          "Round_Shield",
+          "Spike_Shield",
+          "1H_Sword"
+        ],
+        "team_parts": [
+          "Knight_Cape"
+        ]
+      }
+    ],
+    "animations": {
+      "idle": "2H_Melee_Idle",
+      "walk": "Running_A",
+      "attack": "2H_Melee_Attack_Slice",
+      "work": "1H_Melee_Attack_Chop",
+      "death": "Death_A"
+    }
+  },
+  "name": "Knight",
+  "description": "Fast, heavily armoured cavalry.",
+  "hp": 140,
+  "speed": 4.0,
+  "radius": 0.42,
+  "damage": 15,
+  "armor": 4,
+  "range": 0.5,
+  "cooldown": 1.2,
+  "sight": 8,
+  "cost": {
+    "gold": 150,
+    "wood": 50
+  },
+  "food": 2,
+  "train_time": 26,
+  "hotkey": "K",
+  "requires": [
+    "blacksmith"
+  ],
+  "bar_height": 1.8
+}

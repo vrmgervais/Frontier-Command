@@ -1,0 +1,45 @@
+{
+  "id": "blacksmith",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/buildings/building_blacksmith_{team}.gltf",
+        "scale": 2.1
+      }
+    ],
+    "construction": [
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_A.gltf",
+        "scale": 2.2
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_B.gltf",
+        "scale": 2.2
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_C.gltf",
+        "scale": 2.2
+      }
+    ]
+  },
+  "name": "Blacksmith",
+  "description": "Weapon and armour upgrades. Unlocks knights.",
+  "size": 3,
+  "height": 2.1,
+  "hp": 550,
+  "armor": 4,
+  "sight": 5,
+  "cost": {
+    "gold": 140,
+    "wood": 100
+  },
+  "build_time": 32,
+  "hotkey": "K",
+  "upgrades": [
+    "weapons",
+    "armour"
+  ],
+  "requires": [
+    "barracks"
+  ]
+}

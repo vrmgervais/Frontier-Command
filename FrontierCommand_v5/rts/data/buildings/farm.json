@@ -1,0 +1,48 @@
+{
+  "id": "farm",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/buildings/building_grain.gltf",
+        "scale": 0.95
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_home_A_{team}.gltf",
+        "scale": 1.35,
+        "offset": [
+          -0.3,
+          0,
+          -0.3
+        ]
+      }
+    ],
+    "construction": [
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_A.gltf",
+        "scale": 1.6
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_B.gltf",
+        "scale": 1.6
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_C.gltf",
+        "scale": 1.6
+      }
+    ]
+  },
+  "name": "Farm",
+  "description": "Feeds your army: +6 food.",
+  "size": 2,
+  "height": 1.7,
+  "hp": 250,
+  "armor": 2,
+  "sight": 4,
+  "cost": {
+    "gold": 60,
+    "wood": 40
+  },
+  "build_time": 16,
+  "hotkey": "F",
+  "food_provided": 6
+}

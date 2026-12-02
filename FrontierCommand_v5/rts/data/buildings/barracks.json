@@ -1,0 +1,43 @@
+{
+  "id": "barracks",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/buildings/building_barracks_{team}.gltf",
+        "scale": 1.75
+      }
+    ],
+    "construction": [
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_A.gltf",
+        "scale": 2.2
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_B.gltf",
+        "scale": 2.2
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_C.gltf",
+        "scale": 2.2
+      }
+    ]
+  },
+  "name": "Barracks",
+  "description": "Trains soldiers.",
+  "size": 3,
+  "height": 2.8,
+  "hp": 600,
+  "armor": 4,
+  "sight": 6,
+  "cost": {
+    "gold": 160,
+    "wood": 100
+  },
+  "build_time": 35,
+  "hotkey": "B",
+  "trains": [
+    "footman",
+    "archer",
+    "knight"
+  ]
+}

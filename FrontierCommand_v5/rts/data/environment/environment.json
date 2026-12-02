@@ -1,0 +1,46 @@
+{
+  "id": "environment",
+  "terrain": {
+    "hill_height": 2.4,
+    "hill_frequency": 0.042,
+    "ridge_height": 4.2
+  },
+  "foliage": {
+    "density": 1.0
+  },
+  "day": {
+    "length_seconds": 600,
+    "start_hour": 8.0,
+    "keys": [
+      {"hour": 0,    "sun": "#8aa6ff", "sun_energy": 0.42, "ambient": "#5a72b8", "ambient_energy": 0.52, "sky": "#050914", "cloud": "#46557a", "night": 1.0},
+      {"hour": 4.5,  "sun": "#8aa6ff", "sun_energy": 0.38, "ambient": "#5a6cae", "ambient_energy": 0.5,  "sky": "#080b18", "cloud": "#4b5578", "night": 1.0},
+      {"hour": 6.5,  "sun": "#ffb27a", "sun_energy": 0.85, "ambient": "#a58fae", "ambient_energy": 0.52, "sky": "#201720", "cloud": "#ffc2a8", "night": 0.2},
+      {"hour": 9,    "sun": "#fff0d4", "sun_energy": 1.3,  "ambient": "#9eb2d9", "ambient_energy": 0.55, "sky": "#060a0f", "cloud": "#ffffff", "night": 0.0},
+      {"hour": 13,   "sun": "#fffaee", "sun_energy": 1.42, "ambient": "#a8bde0", "ambient_energy": 0.58, "sky": "#060a0f", "cloud": "#ffffff", "night": 0.0},
+      {"hour": 17,   "sun": "#ffdfa8", "sun_energy": 1.25, "ambient": "#a3a8c8", "ambient_energy": 0.55, "sky": "#0b0a10", "cloud": "#fff0d8", "night": 0.0},
+      {"hour": 19,   "sun": "#ff9a5c", "sun_energy": 1.05, "ambient": "#a58ab0", "ambient_energy": 0.6, "sky": "#1f111a", "cloud": "#ff9c78", "night": 0.3},
+      {"hour": 20.5, "sun": "#8aa6ff", "sun_energy": 0.42, "ambient": "#5a72b8", "ambient_energy": 0.52, "sky": "#080c1a", "cloud": "#4b5a82", "night": 1.0}
+    ]
+  },
+  "weather": {
+    "change_every": [70, 150],
+    "fade_seconds": 14,
+    "types": [
+      {"id": "clear",  "name": "Clear",  "weight": 4.0, "cloud": 0.22, "shadow": 0.34, "light": 1.0,  "wind": 0.25},
+      {"id": "cloudy", "name": "Cloudy", "weight": 3.0, "cloud": 0.62, "shadow": 0.42, "light": 0.88, "wind": 0.5},
+      {"id": "rain",   "name": "Rain",   "weight": 2.0, "cloud": 0.82, "shadow": 0.3,  "light": 0.68, "wind": 0.7, "rain": 0.7, "mist": 0.08},
+      {"id": "storm",  "name": "Storm",  "weight": 1.0, "cloud": 0.95, "shadow": 0.28, "light": 0.55, "wind": 1.3, "rain": 1.0, "mist": 0.1, "lightning": 1.0},
+      {"id": "mist",   "name": "Mist",   "weight": 1.2, "cloud": 0.4,  "shadow": 0.18, "light": 0.85, "wind": 0.1, "mist": 0.4},
+      {"id": "snow",   "name": "Snow",   "weight": 1.0, "cloud": 0.7,  "shadow": 0.22, "light": 0.85, "wind": 0.4, "snow": 1.0, "mist": 0.1}
+    ]
+  },
+  "wildlife": {
+    "deer": 7,
+    "rabbit": 10,
+    "duck": 6,
+    "bird_flocks": 4,
+    "butterflies": 22,
+    "fireflies": 45,
+    "per_tiles": 4096
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lumber_mill",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/buildings/building_lumbermill_{team}.gltf",
+        "scale": 1.9,
+        "offset": [
+          0,
+          0.1,
+          0
+        ]
+      }
+    ],
+    "construction": [
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_A.gltf",
+        "scale": 2.2
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_B.gltf",
+        "scale": 2.2
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_C.gltf",
+        "scale": 2.2
+      }
+    ]
+  },
+  "name": "Lumber Mill",
+  "description": "Wood drop-off. Unlocks archers and arrow upgrades.",
+  "size": 3,
+  "height": 2.4,
+  "hp": 500,
+  "armor": 3,
+  "sight": 6,
+  "cost": {
+    "gold": 120,
+    "wood": 60
+  },
+  "build_time": 28,
+  "hotkey": "L",
+  "dropoff": [
+    "wood"
+  ],
+  "upgrades": [
+    "arrows"
+  ]
+}

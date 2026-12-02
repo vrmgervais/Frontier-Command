@@ -1,0 +1,62 @@
+{
+  "id": "hero_knight",
+  "order": 1,
+  "name": "Champion",
+  "hero": true,
+  "food": 0,
+  "cost": {
+    "gold": 0,
+    "wood": 0
+  },
+  "hotkey": "",
+  "train_time": 0,
+  "radius": 0.42,
+  "sight": 10,
+  "respawn": 60,
+  "regen": 4.0,
+  "bar_height": 1.95,
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/characters/Knight.glb",
+        "scale": 0.68,
+        "hide": [
+          "1H_Sword_Offhand",
+          "Badge_Shield",
+          "Rectangle_Shield",
+          "Round_Shield",
+          "2H_Sword",
+          "Knight_Helmet"
+        ],
+        "team_parts": [
+          "Knight_Cape"
+        ]
+      }
+    ],
+    "animations": {
+      "idle": "Idle",
+      "walk": "Running_A",
+      "attack": "1H_Melee_Attack_Slice_Diagonal",
+      "work": "1H_Melee_Attack_Slice_Diagonal",
+      "ability": "Cheer",
+      "death": "Death_A"
+    }
+  },
+  "description": "Armoured leader who keeps an army alive.",
+  "hp": 520,
+  "speed": 3.2,
+  "damage": 22,
+  "armor": 5,
+  "range": 0.55,
+  "cooldown": 1.1,
+  "ability": {
+    "id": "rally",
+    "name": "Rallying Cry",
+    "type": "heal",
+    "icon": "heal",
+    "amount": 90,
+    "radius": 5.5,
+    "cooldown": 35,
+    "description": "Heals your hero and nearby units for 90."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "arrows",
+  "name": "Better Arrows",
+  "description": "+2 damage for archers and towers.",
+  "applies": [
+    "archer",
+    "tower"
+  ],
+  "stat": "damage",
+  "amount": 2,
+  "cost": {
+    "gold": 150,
+    "wood": 100
+  },
+  "time": 30,
+  "hotkey": "A",
+  "icon_model": {
+    "path": "res://assets/kaykit/items/arrow_bundle.gltf"
+  }
+}

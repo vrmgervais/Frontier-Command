@@ -1,0 +1,20 @@
+{
+  "id": "armour",
+  "name": "Stronger Armour",
+  "description": "+2 armour for footmen and knights.",
+  "applies": [
+    "footman",
+    "knight"
+  ],
+  "stat": "armor",
+  "amount": 2,
+  "cost": {
+    "gold": 200,
+    "wood": 100
+  },
+  "time": 35,
+  "hotkey": "R",
+  "icon_model": {
+    "path": "res://assets/kaykit/items/shield_square_color.gltf"
+  }
+}

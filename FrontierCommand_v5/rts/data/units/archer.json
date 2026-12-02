@@ -1,0 +1,49 @@
+{
+  "id": "archer",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/characters/Rogue_Hooded.glb",
+        "scale": 0.46,
+        "hide": [
+          "Knife_Offhand",
+          "1H_Crossbow",
+          "Knife",
+          "Throwable"
+        ],
+        "team_parts": [
+          "Rogue_Cape"
+        ]
+      }
+    ],
+    "animations": {
+      "idle": "Idle",
+      "walk": "Walking_A",
+      "attack": "2H_Ranged_Shoot",
+      "work": "1H_Melee_Attack_Chop",
+      "death": "Death_A"
+    }
+  },
+  "name": "Archer",
+  "description": "Ranged attacker. Fragile up close.",
+  "hp": 50,
+  "speed": 2.8,
+  "radius": 0.28,
+  "damage": 8,
+  "armor": 0,
+  "range": 5.0,
+  "cooldown": 1.4,
+  "sight": 8,
+  "cost": {
+    "gold": 70,
+    "wood": 30
+  },
+  "food": 1,
+  "train_time": 18,
+  "hotkey": "R",
+  "projectile": "arrow",
+  "requires": [
+    "lumber_mill"
+  ],
+  "bar_height": 1.3
+}

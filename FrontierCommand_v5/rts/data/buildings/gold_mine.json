@@ -1,0 +1,26 @@
+{
+  "id": "gold_mine",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/buildings/building_mine_{team}.gltf",
+        "scale": 1.5
+      }
+    ]
+  },
+  "name": "Gold Mine",
+  "description": "Send workers here to gather gold.",
+  "size": 3,
+  "height": 1.9,
+  "hp": 1,
+  "armor": 0,
+  "sight": 0,
+  "cost": {
+    "gold": 0,
+    "wood": 0
+  },
+  "build_time": 0,
+  "hotkey": "",
+  "gold": 8000,
+  "resource": true
+}

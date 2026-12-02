@@ -1,0 +1,67 @@
+{
+  "id": "hero_wizard",
+  "order": 2,
+  "name": "Wizard",
+  "hero": true,
+  "food": 0,
+  "cost": {
+    "gold": 0,
+    "wood": 0
+  },
+  "hotkey": "",
+  "train_time": 0,
+  "radius": 0.42,
+  "sight": 10,
+  "respawn": 60,
+  "regen": 4.0,
+  "bar_height": 1.95,
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/characters/Mage.glb",
+        "scale": 0.66,
+        "hide": [
+          "Spellbook",
+          "Spellbook_open",
+          "1H_Wand"
+        ],
+        "team_parts": [
+          "Mage_Cape",
+          "Mage_Hat"
+        ]
+      }
+    ],
+    "animations": {
+      "idle": "Idle",
+      "walk": "Running_A",
+      "attack": "Spellcast_Shoot",
+      "work": "Spellcast_Shoot",
+      "ability": "Spellcast_Long",
+      "death": "Death_A"
+    }
+  },
+  "description": "Fragile spellcaster whose attacks splash.",
+  "hp": 300,
+  "speed": 2.8,
+  "damage": 20,
+  "armor": 1,
+  "range": 6.0,
+  "cooldown": 1.5,
+  "projectile": "bolt",
+  "splash": {
+    "radius": 1.3,
+    "factor": 0.5
+  },
+  "ability": {
+    "id": "fireball",
+    "name": "Meteor",
+    "type": "blast",
+    "icon": "fireball",
+    "damage": 85,
+    "radius": 2.4,
+    "range": 8.0,
+    "delay": 0.8,
+    "cooldown": 28,
+    "description": "Calls a meteor onto an area for 85 damage."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "footman",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/characters/Knight.glb",
+        "scale": 0.48,
+        "hide": [
+          "1H_Sword_Offhand",
+          "Badge_Shield",
+          "Rectangle_Shield",
+          "Spike_Shield",
+          "2H_Sword"
+        ],
+        "team_parts": [
+          "Knight_Cape",
+          "Knight_Helmet"
+        ]
+      }
+    ],
+    "animations": {
+      "idle": "Idle",
+      "walk": "Walking_A",
+      "attack": "1H_Melee_Attack_Slice_Diagonal",
+      "work": "1H_Melee_Attack_Chop",
+      "death": "Death_A"
+    }
+  },
+  "name": "Footman",
+  "description": "Sturdy melee soldier.",
+  "hp": 80,
+  "speed": 2.6,
+  "radius": 0.32,
+  "damage": 10,
+  "armor": 2,
+  "range": 0.45,
+  "cooldown": 1.1,
+  "sight": 7,
+  "cost": {
+    "gold": 80,
+    "wood": 0
+  },
+  "food": 1,
+  "train_time": 16,
+  "hotkey": "F",
+  "bar_height": 1.4
+}

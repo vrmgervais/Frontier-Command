@@ -1,0 +1,60 @@
+{
+  "id": "hero_barbarian",
+  "order": 4,
+  "name": "Berserker",
+  "hero": true,
+  "food": 0,
+  "cost": {
+    "gold": 0,
+    "wood": 0
+  },
+  "hotkey": "",
+  "train_time": 0,
+  "radius": 0.42,
+  "sight": 10,
+  "respawn": 60,
+  "regen": 4.0,
+  "bar_height": 1.95,
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/characters/Barbarian.glb",
+        "scale": 0.68,
+        "hide": [
+          "1H_Axe_Offhand",
+          "Barbarian_Round_Shield",
+          "1H_Axe",
+          "Mug"
+        ],
+        "team_parts": [
+          "Barbarian_Cape"
+        ]
+      }
+    ],
+    "animations": {
+      "idle": "2H_Melee_Idle",
+      "walk": "Running_A",
+      "attack": "2H_Melee_Attack_Chop",
+      "work": "2H_Melee_Attack_Chop",
+      "ability": "2H_Melee_Attack_Spinning",
+      "death": "Death_A"
+    }
+  },
+  "description": "Hits hard and carves through crowds.",
+  "hp": 460,
+  "speed": 3.4,
+  "damage": 30,
+  "armor": 3,
+  "range": 0.55,
+  "cooldown": 1.25,
+  "ability": {
+    "id": "whirlwind",
+    "name": "Whirlwind",
+    "type": "nova",
+    "icon": "whirl",
+    "damage": 60,
+    "radius": 2.4,
+    "cooldown": 18,
+    "description": "Strikes every enemy around the hero for 60."
+  }
+}

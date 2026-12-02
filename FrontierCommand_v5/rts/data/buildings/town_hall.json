@@ -1,0 +1,46 @@
+{
+  "id": "town_hall",
+  "model": {
+    "parts": [
+      {
+        "path": "res://assets/kaykit/buildings/building_castle_{team}.gltf",
+        "scale": 1.25
+      }
+    ],
+    "construction": [
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_A.gltf",
+        "scale": 2.8
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_B.gltf",
+        "scale": 2.8
+      },
+      {
+        "path": "res://assets/kaykit/buildings/building_stage_C.gltf",
+        "scale": 2.8
+      }
+    ]
+  },
+  "name": "Town Hall",
+  "description": "Trains workers. Drop-off for gold and wood. +8 food.",
+  "size": 4,
+  "height": 4.1,
+  "hp": 1000,
+  "armor": 5,
+  "sight": 9,
+  "cost": {
+    "gold": 400,
+    "wood": 250
+  },
+  "build_time": 60,
+  "hotkey": "T",
+  "food_provided": 8,
+  "trains": [
+    "worker"
+  ],
+  "dropoff": [
+    "gold",
+    "wood"
+  ]
+}
